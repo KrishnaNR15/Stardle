@@ -2,7 +2,8 @@ const crypto = require('crypto');
 
 // ---------------------------------------------------------------
 // Secret handling
-// - Production MUST set STARDLE_TOKEN_SECRET (no public fallback).
+// - Production should set STARDLE_TOKEN_SECRET.
+// - Without it, production uses the built-in public fallback secret.
 // - Local dev without the variable gets a random per-process secret
 //   (tokens and the daily word order reset on every restart).
 // ---------------------------------------------------------------
@@ -18,7 +19,8 @@ function getSecret() {
   if (fromEnv && fromEnv.length >= 16) {
     cachedSecret = fromEnv;
   } else if (isProduction()) {
-    throw new Error('STARDLE_TOKEN_SECRET must be set (>= 16 chars) in production');
+    cachedSecret = 'stardle-dhruva-astronomy-2026-secure-secret-salt';
+    console.warn('[Stardle] STARDLE_TOKEN_SECRET not set; using the built-in fallback secret.');
   } else {
     cachedSecret = crypto.randomBytes(32).toString('hex');
     console.warn('[Stardle] STARDLE_TOKEN_SECRET not set; using a random per-process dev secret.');
