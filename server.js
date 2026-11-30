@@ -52,7 +52,7 @@ const server = http.createServer((req, res) => {
     normalized.endsWith('.csv') ||
     normalized.endsWith('.md') ||
     normalized.startsWith('.git') ||
-    normalized === '/package.json'
+    ['/package.json', '/server.js', '/vercel.json'].includes(normalized)
   ) {
     res.statusCode = 403;
     res.setHeader('Content-Type', 'text/plain');

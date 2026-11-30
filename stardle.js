@@ -144,6 +144,11 @@ async function loadStardlePuzzle() {
       }
       updateHintPanel(data.hint);
       handleDailyPuzzleState(data.date);
+      // Adopt the server-issued session token only if no same-day token was restored.
+      if (data.token && !window.stardleToken) {
+        window.stardleToken = data.token;
+        if (typeof State !== 'undefined') State.token = data.token;
+      }
     }
   } catch (e) {
     console.warn('[Stardle] Could not load puzzle info:', e);
@@ -162,8 +167,7 @@ function handleDailyPuzzleState(todayIST) {
     }
   })();
 
-  const isStaleWord = saved?.wordle && saved.wordle.toLowerCase() !== 'muons';
-  const isNewDay = (lastPlayedDate && lastPlayedDate !== todayIST) || (saved?.date && saved.date !== todayIST) || isStaleWord;
+  const isNewDay = (lastPlayedDate && lastPlayedDate !== todayIST) || (saved?.date && saved.date !== todayIST);
 
   // If today is a new calendar day in IST:
   if (isNewDay) {

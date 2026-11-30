@@ -1,6 +1,8 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const crypto = require('crypto');
+const { getSecret } = require('./session');
 
 const IST_OFFSET_MS = 330 * 60 * 1000; // UTC+5:30 in ms
 
@@ -13,30 +15,23 @@ try {
   console.error('[Stardle Backend] Error reading words.json:', e);
 }
 
-// Load dictionary of valid 5-letter words from possibleWords.js
+// Load dictionary of valid 5-letter words from possibleWords.js.
+// The file is a browser Worker script that declares `var possibleWords = () => [...]`
+// (not exported), so evaluate it in an isolated vm context and read the binding back.
 let dictionarySet = new Set();
 try {
   const possibleWordsFilePath = path.join(__dirname, '..', '..', 'possibleWords.js');
-  if (fs.existsSync(possibleWordsFilePath)) {
-    try {
-      // First attempt direct require (fastest)
-      delete require.cache[require.resolve(possibleWordsFilePath)];
-      const pwModule = require(possibleWordsFilePath);
-      if (typeof pwModule.possibleWords === 'function') {
-        pwModule.possibleWords().forEach(w => dictionarySet.add(w.toLowerCase().trim()));
-      }
-    } catch (_) {
-      // Fallback via vm context
-      const content = fs.readFileSync(possibleWordsFilePath, 'utf8');
-      const ctx = {};
-      vm.runInNewContext(content, ctx);
-      if (typeof ctx.possibleWords === 'function') {
-        ctx.possibleWords().forEach(w => dictionarySet.add(w.toLowerCase().trim()));
-      }
-    }
+  const content = fs.readFileSync(possibleWordsFilePath, 'utf8');
+  const ctx = { postMessage() {} };
+  vm.runInNewContext(content, ctx, { timeout: 2000 });
+  if (typeof ctx.possibleWords === 'function') {
+    ctx.possibleWords().forEach(w => {
+      const n = String(w).toLowerCase().trim();
+      if (n.length === 5) dictionarySet.add(n);
+    });
   }
 } catch (e) {
-  console.warn('[Stardle Backend] Error loading possibleWords.js dictionary:', e);
+  console.error('[Stardle Backend] Error loading possibleWords.js dictionary:', e);
 }
 
 // Ensure all curated words are also recognized as valid words
@@ -61,16 +56,35 @@ function getDaysSinceEpoch() {
   return Math.floor((nowIST - epoch) / (24 * 60 * 60 * 1000));
 }
 
-// Fixed sequential daily word progression:
-// Words in words.json are ordered with the 11 already-played words first:
-//   0: apsis, 1: epoch, 2: comet, 3: lunar, 4: helio, 5: orbit, 6: solar,
-//   7: night, 8: atoms, 9: laser, 10: quark
-// followed by the remaining 27 unplayed words (11: muons, 12: gamma, ...).
-// Offset 1 aligns Day 1036 (Nov 2, 2026 IST) to index 11 (muons).
+// Daily word selection.
+// Words are served in cycles of N days (N = list length). Within each cycle the order is a
+// Fisher-Yates shuffle driven by HMAC(secret, cycle, i), so the word list and this code
+// being public do not reveal which word comes on which day.
+const orderCache = new Map();
+
+function seededRandom(cycle, i) {
+  const h = crypto.createHmac('sha256', getSecret()).update(`order:${cycle}:${i}`).digest();
+  return h.readUInt32BE(0) / 0x100000000;
+}
+
+function getCycleOrder(cycle, length) {
+  const key = `${cycle}:${length}`;
+  if (orderCache.has(key)) return orderCache.get(key);
+  const order = Array.from({ length }, (_, i) => i);
+  for (let i = length - 1; i > 0; i--) {
+    const j = Math.floor(seededRandom(cycle, i) * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  if (orderCache.size > 8) orderCache.clear();
+  orderCache.set(key, order);
+  return order;
+}
+
 function getISTDayIndex(length = curatedWords.length) {
   if (!length) return 0;
-  const days = getDaysSinceEpoch();
-  return ((days + 1) % length + length) % length;
+  const days = Math.max(0, getDaysSinceEpoch());
+  const cycle = Math.floor(days / length);
+  return getCycleOrder(cycle, length)[days % length];
 }
 
 function getTodayWordEntry() {
@@ -137,6 +151,9 @@ function getPuzzleInfo() {
 }
 
 module.exports = {
+  getCycleOrder,
+  getDaysSinceEpoch,
+  getISTDayIndex,
   getISTDateString,
   getTodayWordEntry,
   isValidWord,

@@ -38,7 +38,21 @@
       "source": "/:file*.md",
       "destination": "/",
       "permanent": false
+    },
+    {
+      "source": "/package.json",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/server.js",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/vercel.json",
+      "destination": "/",
+      "permanent": false
     }
   ]
 }
-
