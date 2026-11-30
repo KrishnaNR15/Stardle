@@ -15,6 +15,59 @@ try {
   console.error('[Stardle Backend] Error reading words.json:', e);
 }
 
+// Load date-to-word mappings from the CSV. Dates use DD-MM-YYYY.
+const dateWordsPath = path.join(__dirname, '..', '_data', 'astrophysics_wordle_song_links-4.csv');
+const datedWordMap = new Map();
+
+function parseCsvLine(line) {
+  const fields = [];
+  let field = '';
+  let inQuotes = false;
+  for (let i = 0; i < line.length; i++) {
+    const char = line[i];
+    if (char === '"') {
+      if (inQuotes && line[i + 1] === '"') {
+        field += '"';
+        i++;
+      } else {
+        inQuotes = !inQuotes;
+      }
+    } else if (char === ',' && !inQuotes) {
+      fields.push(field);
+      field = '';
+    } else {
+      field += char;
+    }
+  }
+  fields.push(field);
+  return fields;
+}
+
+function normalizeDisplayDate(dateString) {
+  const match = /^(\d{2})-(\d{2})-(\d{4})$/.exec(String(dateString).trim());
+  if (!match) return null;
+  return `${match[3]}-${match[2]}-${match[1]}`;
+}
+
+try {
+  const lines = fs.readFileSync(dateWordsPath, 'utf8').split(/\r?\n/).filter(Boolean);
+  if (lines.length > 1) {
+    const headers = parseCsvLine(lines[0]).map(header => header.trim());
+    const dateIndex = headers.indexOf('Date');
+    const wordIndex = headers.indexOf('Word');
+    if (dateIndex !== -1 && wordIndex !== -1) {
+      for (const line of lines.slice(1)) {
+        const fields = parseCsvLine(line);
+        const isoDate = normalizeDisplayDate(fields[dateIndex]);
+        const word = String(fields[wordIndex] || '').trim().toLowerCase();
+        if (isoDate && word) datedWordMap.set(isoDate, word);
+      }
+    }
+  }
+} catch (e) {
+  console.error('[Stardle Backend] Error reading dated CSV:', e);
+}
+
 // Load dictionary of valid 5-letter words from possibleWords.js.
 // The file is a browser Worker script that declares `var possibleWords = () => [...]`
 // (not exported), so evaluate it in an isolated vm context and read the binding back.
@@ -50,8 +103,14 @@ function getISTDateString() {
   return istDate.toISOString().slice(0, 10);
 }
 
-function getDaysSinceEpoch() {
+function getDaysSinceEpoch(dateString) {
   const epoch = new Date('2024-01-01T00:00:00Z').getTime();
+  if (dateString) {
+    const date = new Date(`${dateString}T00:00:00Z`).getTime();
+    if (Number.isFinite(date)) {
+      return Math.max(0, Math.floor((date - epoch) / (24 * 60 * 60 * 1000)));
+    }
+  }
   const nowIST = Date.now() + IST_OFFSET_MS;
   return Math.floor((nowIST - epoch) / (24 * 60 * 60 * 1000));
 }
@@ -87,10 +146,22 @@ function getISTDayIndex(length = curatedWords.length) {
   return getCycleOrder(cycle, length)[days % length];
 }
 
-function getTodayWordEntry() {
+function getWordEntryByDate(dateString) {
+  const mappedWord = datedWordMap.get(dateString);
+  if (mappedWord) {
+    const datedEntry = curatedWords.find(entry =>
+      String(entry.word).toLowerCase().trim() === mappedWord
+    );
+    if (datedEntry) return datedEntry;
+  }
+
   if (!curatedWords.length) return null;
-  const idx = getISTDayIndex(curatedWords.length);
-  return curatedWords[idx];
+  const fallbackIndex = Math.max(0, getDaysSinceEpoch(dateString)) % curatedWords.length;
+  return curatedWords[fallbackIndex];
+}
+
+function getTodayWordEntry() {
+  return getWordEntryByDate(getISTDateString());
 }
 
 function isValidWord(guess) {
@@ -155,6 +226,7 @@ module.exports = {
   getDaysSinceEpoch,
   getISTDayIndex,
   getISTDateString,
+  getWordEntryByDate,
   getTodayWordEntry,
   isValidWord,
   evaluateGuess,
