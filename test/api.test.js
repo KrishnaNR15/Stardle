@@ -28,6 +28,10 @@ test('dictionary loads fully (not just curated words)', () => {
   assert.ok(!core.isValidWord('zzzzz'));
 });
 
+test('dated CSV mapping selects the row for 30-11-2026', () => {
+  assert.strictEqual(core.getWordEntryByDate('2026-11-30').word, 'umbra');
+});
+
 test('puzzle-info issues a token and never reveals the word', async () => {
   const r = await call(puzzleInfo, { method: 'GET', ip: '2.2.2.2' });
   assert.ok(r.body.token);
