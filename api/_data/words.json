@@ -378,5 +378,305 @@
     "youtube": "https://music.youtube.com/search?q=Cosmic+Love+Florence+%2B+The+Machine",
     "articleUrl": "https://en.wikipedia.org/wiki/Outer_space",
     "explanation": "Outer space, or simply space, is the expanse that exists beyond Earth's atmosphere. It is largely a vacuum, containing dust, gas, cosmic rays, and billions of galaxies."
+  },
+  {
+    "word": "umbra",
+    "song": "Shadow of the Day",
+    "artist": "Linkin Park",
+    "spotify": "https://open.spotify.com/search/Shadow+of+the+Day+Linkin+Park",
+    "apple": "https://music.apple.com/us/search?term=Shadow+of+the+Day+Linkin+Park",
+    "youtube": "https://music.youtube.com/search?q=Shadow+of+the+Day+Linkin+Park",
+    "articleUrl": "https://en.wikipedia.org/wiki/Umbra,_penumbra_and_antumbra",
+    "explanation": "The umbra is the fully shaded inner region of a shadow cast by an astronomical body, where the light source is completely blocked (such as during a total solar eclipse)."
+  },
+  {
+    "word": "flare",
+    "song": "Eruption",
+    "artist": "Van Halen",
+    "spotify": "https://open.spotify.com/search/Eruption+Van+Halen",
+    "apple": "https://music.apple.com/us/search?term=Eruption+Van+Halen",
+    "youtube": "https://music.youtube.com/search?q=Eruption+Van+Halen",
+    "articleUrl": "https://en.wikipedia.org/wiki/Solar_flare",
+    "explanation": "A solar flare is an intense, localized burst of electromagnetic radiation from the Sun's atmosphere, caused by the release of magnetic energy associated with sunspots."
+  },
+  {
+    "word": "tidal",
+    "song": "Ocean Eyes",
+    "artist": "Billie Eilish",
+    "spotify": "https://open.spotify.com/search/Ocean+Eyes+Billie+Eilish",
+    "apple": "https://music.apple.com/us/search?term=Ocean+Eyes+Billie+Eilish",
+    "youtube": "https://music.youtube.com/search?q=Ocean+Eyes+Billie+Eilish",
+    "articleUrl": "https://en.wikipedia.org/wiki/Tidal_force",
+    "explanation": "Tidal forces arise from gravitational gradients exerted by a body (like the Moon or Sun) across another celestial object, causing ocean bulges, orbital locking, or tidal disruption."
+  },
+  {
+    "word": "phase",
+    "song": "Changes",
+    "artist": "David Bowie",
+    "spotify": "https://open.spotify.com/search/Changes+David+Bowie",
+    "apple": "https://music.apple.com/us/search?term=Changes+David+Bowie",
+    "youtube": "https://music.youtube.com/search?q=Changes+David+Bowie",
+    "articleUrl": "https://en.wikipedia.org/wiki/Planetary_phase",
+    "explanation": "A planetary or lunar phase describes the changing shape of the illuminated portion of a celestial body as observed from a viewpoint such as Earth."
+  },
+  {
+    "word": "pulse",
+    "song": "Heartbeat",
+    "artist": "Childish Gambino",
+    "spotify": "https://open.spotify.com/search/Heartbeat+Childish+Gambino",
+    "apple": "https://music.apple.com/us/search?term=Heartbeat+Childish+Gambino",
+    "youtube": "https://music.youtube.com/search?q=Heartbeat+Childish+Gambino",
+    "articleUrl": "https://en.wikipedia.org/wiki/Pulsar",
+    "explanation": "Pulsars are highly magnetized rotating neutron stars that emit periodic beams of electromagnetic radiation observed as precise rhythmic pulses."
+  },
+  {
+    "word": "burst",
+    "song": "Dynamite",
+    "artist": "Taio Cruz",
+    "spotify": "https://open.spotify.com/search/Dynamite+Taio+Cruz",
+    "apple": "https://music.apple.com/us/search?term=Dynamite+Taio+Cruz",
+    "youtube": "https://music.youtube.com/search?q=Dynamite+Taio+Cruz",
+    "articleUrl": "https://en.wikipedia.org/wiki/Gamma-ray_burst",
+    "explanation": "Gamma-ray bursts (GRBs) are immensely energetic cosmic explosions observed in distant galaxies, representing the brightest electromagnetic events known in the universe."
+  },
+  {
+    "word": "shock",
+    "song": "Thunder",
+    "artist": "Imagine Dragons",
+    "spotify": "https://open.spotify.com/search/Thunder+Imagine+Dragons",
+    "apple": "https://music.apple.com/us/search?term=Thunder+Imagine+Dragons",
+    "youtube": "https://music.youtube.com/search?q=Thunder+Imagine+Dragons",
+    "articleUrl": "https://en.wikipedia.org/wiki/Shock_wave",
+    "explanation": "An astrophysical shock wave occurs when a disturbance propagates faster than the local sound speed in plasma or gas, such as in supernova remnants or planetary bow shocks."
+  },
+  {
+    "word": "rings",
+    "song": "Saturn",
+    "artist": "SZA",
+    "spotify": "https://open.spotify.com/search/Saturn+SZA",
+    "apple": "https://music.apple.com/us/search?term=Saturn+SZA",
+    "youtube": "https://music.youtube.com/search?q=Saturn+SZA",
+    "articleUrl": "https://en.wikipedia.org/wiki/Ring_system",
+    "explanation": "Planetary rings are flat discs of countless ice and rock particles orbiting giant planets such as Saturn and Uranus, mostly within the planet's Roche limit."
+  },
+  {
+    "word": "giant",
+    "song": "Larger Than Life",
+    "artist": "Backstreet Boys",
+    "spotify": "https://open.spotify.com/search/Larger+Than+Life+Backstreet+Boys",
+    "apple": "https://music.apple.com/us/search?term=Larger+Than+Life+Backstreet+Boys",
+    "youtube": "https://music.youtube.com/search?q=Larger+Than+Life+Backstreet+Boys",
+    "articleUrl": "https://en.wikipedia.org/wiki/Giant_star",
+    "explanation": "A giant star is an evolved star with substantially larger radius and luminosity than a main-sequence star of the same surface temperature, having exhausted core hydrogen."
+  },
+  {
+    "word": "prism",
+    "song": "Any Colour You Like",
+    "artist": "Pink Floyd",
+    "spotify": "https://open.spotify.com/search/Any+Colour+You+Like+Pink+Floyd",
+    "apple": "https://music.apple.com/us/search?term=Any+Colour+You+Like+Pink+Floyd",
+    "youtube": "https://music.youtube.com/search?q=Any+Colour+You+Like+Pink+Floyd",
+    "articleUrl": "https://en.wikipedia.org/wiki/Prism",
+    "explanation": "In astronomical spectroscopy, prisms disperse incoming starlight into its constituent wavelengths, revealing absorption and emission lines that identify stellar composition."
+  },
+  {
+    "word": "lumen",
+    "song": "Flashlight",
+    "artist": "Jessie J",
+    "spotify": "https://open.spotify.com/search/Flashlight+Jessie+J",
+    "apple": "https://music.apple.com/us/search?term=Flashlight+Jessie+J",
+    "youtube": "https://music.youtube.com/search?q=Flashlight+Jessie+J",
+    "articleUrl": "https://en.wikipedia.org/wiki/Lumen_(unit)",
+    "explanation": "The lumen is the SI unit of luminous flux, measuring the total perceived optical power emitted by a light source or celestial radiator."
+  },
+  {
+    "word": "conic",
+    "song": "Circles",
+    "artist": "Post Malone",
+    "spotify": "https://open.spotify.com/search/Circles+Post+Malone",
+    "apple": "https://music.apple.com/us/search?term=Circles+Post+Malone",
+    "youtube": "https://music.youtube.com/search?q=Circles+Post+Malone",
+    "articleUrl": "https://en.wikipedia.org/wiki/Conic_section",
+    "explanation": "Under Keplerian two-body gravitation, all bound and unbound orbital trajectories take the shape of conic sections: circles, ellipses, parabolas, or hyperbolas."
+  },
+  {
+    "word": "radar",
+    "song": "Somebody's Watching Me",
+    "artist": "Rockwell",
+    "spotify": "https://open.spotify.com/search/Somebody's+Watching+Me+Rockwell",
+    "apple": "https://music.apple.com/us/search?term=Somebody's+Watching+Me+Rockwell",
+    "youtube": "https://music.youtube.com/search?q=Somebody's+Watching+Me+Rockwell",
+    "articleUrl": "https://en.wikipedia.org/wiki/Radar_astronomy",
+    "explanation": "Radar astronomy uses microwave signals bounced off nearby celestial bodies (like asteroids, the Moon, and planets) to map surface topography and calculate precise orbital trajectories."
+  },
+  {
+    "word": "lidar",
+    "song": "Maps",
+    "artist": "Maroon 5",
+    "spotify": "https://open.spotify.com/search/Maps+Maroon+5",
+    "apple": "https://music.apple.com/us/search?term=Maps+Maroon+5",
+    "youtube": "https://music.youtube.com/search?q=Maps+Maroon+5",
+    "articleUrl": "https://en.wikipedia.org/wiki/Lidar",
+    "explanation": "Planetary LiDAR instruments shoot pulsed laser beams to measure distances and construct high-resolution 3D topographic elevation maps of moons and planets."
+  },
+  {
+    "word": "chirp",
+    "song": "Blackbird",
+    "artist": "The Beatles",
+    "spotify": "https://open.spotify.com/search/Blackbird+The+Beatles",
+    "apple": "https://music.apple.com/us/search?term=Blackbird+The+Beatles",
+    "youtube": "https://music.youtube.com/search?q=Blackbird+The+Beatles",
+    "articleUrl": "https://en.wikipedia.org/wiki/Chirp",
+    "explanation": "In gravitational-wave astronomy, a chirp is the characteristic signal emitted by inspiralling compact binaries, rapidly rising in both frequency and amplitude until merger."
+  },
+  {
+    "word": "boson",
+    "song": "Invisible String",
+    "artist": "Taylor Swift",
+    "spotify": "https://open.spotify.com/search/Invisible+String+Taylor+Swift",
+    "apple": "https://music.apple.com/us/search?term=Invisible+String+Taylor+Swift",
+    "youtube": "https://music.youtube.com/search?q=Invisible+String+Taylor+Swift",
+    "articleUrl": "https://en.wikipedia.org/wiki/Boson",
+    "explanation": "Bosons are integer-spin subatomic particles that mediate fundamental forces in the cosmos, named after Indian physicist Satyendra Nath Bose."
+  },
+  {
+    "word": "gluon",
+    "song": "The Chain",
+    "artist": "Fleetwood Mac",
+    "spotify": "https://open.spotify.com/search/The+Chain+Fleetwood+Mac",
+    "apple": "https://music.apple.com/us/search?term=The+Chain+Fleetwood+Mac",
+    "youtube": "https://music.youtube.com/search?q=The+Chain+Fleetwood+Mac",
+    "articleUrl": "https://en.wikipedia.org/wiki/Gluon",
+    "explanation": "Gluons are gauge bosons that act as the exchange particles for the strong nuclear force, binding quarks together inside protons and neutrons across the universe."
+  },
+  {
+    "word": "axion",
+    "song": "Ghost",
+    "artist": "Justin Bieber",
+    "spotify": "https://open.spotify.com/search/Ghost+Justin+Bieber",
+    "apple": "https://music.apple.com/us/search?term=Ghost+Justin+Bieber",
+    "youtube": "https://music.youtube.com/search?q=Ghost+Justin+Bieber",
+    "articleUrl": "https://en.wikipedia.org/wiki/Axion",
+    "explanation": "An axion is a hypothetical ultralight elementary particle originally postulated to resolve the strong CP problem, and a leading candidate for cold dark matter."
+  },
+  {
+    "word": "decay",
+    "song": "Faded",
+    "artist": "Alan Walker",
+    "spotify": "https://open.spotify.com/search/Faded+Alan+Walker",
+    "apple": "https://music.apple.com/us/search?term=Faded+Alan+Walker",
+    "youtube": "https://music.youtube.com/search?q=Faded+Alan+Walker",
+    "articleUrl": "https://en.wikipedia.org/wiki/Radioactive_decay",
+    "explanation": "Radioactive decay is the spontaneous transformation of an unstable atomic nucleus into a more stable state, releasing radiation and driving primordial heat in planets."
+  },
+  {
+    "word": "ionic",
+    "song": "Electric Feel",
+    "artist": "MGMT",
+    "spotify": "https://open.spotify.com/search/Electric+Feel+MGMT",
+    "apple": "https://music.apple.com/us/search?term=Electric+Feel+MGMT",
+    "youtube": "https://music.youtube.com/search?q=Electric+Feel+MGMT",
+    "articleUrl": "https://en.wikipedia.org/wiki/Ion",
+    "explanation": "An ionic state occurs when atoms gain or lose electrons under extreme astrophysical temperatures or ionizing radiation, filling interstellar space with hot cosmic plasma."
+  },
+  {
+    "word": "xenon",
+    "song": "People Are Strange",
+    "artist": "The Doors",
+    "spotify": "https://open.spotify.com/search/People+Are+Strange+The+Doors",
+    "apple": "https://music.apple.com/us/search?term=People+Are+Strange+The+Doors",
+    "youtube": "https://music.youtube.com/search?q=People+Are+Strange+The+Doors",
+    "articleUrl": "https://en.wikipedia.org/wiki/Xenon",
+    "explanation": "Xenon is a heavy noble gas used in deep-space ion propulsion engines (such as NASA's Dawn spacecraft) and in liquid-xenon underground detectors searching for dark matter."
+  },
+  {
+    "word": "ozone",
+    "song": "Mr. Blue Sky",
+    "artist": "Electric Light Orchestra",
+    "spotify": "https://open.spotify.com/search/Mr.+Blue+Sky+Electric+Light+Orchestra",
+    "apple": "https://music.apple.com/us/search?term=Mr.+Blue+Sky+Electric+Light+Orchestra",
+    "youtube": "https://music.youtube.com/search?q=Mr.+Blue+Sky+Electric+Light+Orchestra",
+    "articleUrl": "https://en.wikipedia.org/wiki/Ozone",
+    "explanation": "Atmospheric ozone (O3) absorbs harmful ultraviolet solar radiation in planetary stratospheres and serves as a key biosignature biomarker in exoplanet atmosphere studies."
+  },
+  {
+    "word": "magma",
+    "song": "Pompeii",
+    "artist": "Bastille",
+    "spotify": "https://open.spotify.com/search/Pompeii+Bastille",
+    "apple": "https://music.apple.com/us/search?term=Pompeii+Bastille",
+    "youtube": "https://music.youtube.com/search?q=Pompeii+Bastille",
+    "articleUrl": "https://en.wikipedia.org/wiki/Magma",
+    "explanation": "Magma is molten or semi-molten rock beneath the surface of rocky terrestrial planets and moons, driving volcanism, planetary differentiation, and crust formation."
+  },
+  {
+    "word": "crust",
+    "song": "Rock with You",
+    "artist": "Michael Jackson",
+    "spotify": "https://open.spotify.com/search/Rock+with+You+Michael+Jackson",
+    "apple": "https://music.apple.com/us/search?term=Rock+with+You+Michael+Jackson",
+    "youtube": "https://music.youtube.com/search?q=Rock+with+You+Michael+Jackson",
+    "articleUrl": "https://en.wikipedia.org/wiki/Crust_(geology)",
+    "explanation": "The crust is the outermost solid silicate shell of a terrestrial planet or dwarf planet, chemically distinct from the underlying mantle."
+  },
+  {
+    "word": "alpha",
+    "song": "First Class",
+    "artist": "Jack Harlow",
+    "spotify": "https://open.spotify.com/search/First+Class+Jack+Harlow",
+    "apple": "https://music.apple.com/us/search?term=First+Class+Jack+Harlow",
+    "youtube": "https://music.youtube.com/search?q=First+Class+Jack+Harlow",
+    "articleUrl": "https://en.wikipedia.org/wiki/Bayer_designation",
+    "explanation": "Under Bayer designation in observational astronomy, the Greek letter Alpha (α) typically designates the brightest star within a given constellation (e.g., Alpha Centauri)."
+  },
+  {
+    "word": "omega",
+    "song": "End of Beginning",
+    "artist": "Djo",
+    "spotify": "https://open.spotify.com/search/End+of+Beginning+Djo",
+    "apple": "https://music.apple.com/us/search?term=End+of+Beginning+Djo",
+    "youtube": "https://music.youtube.com/search?q=End+of+Beginning+Djo",
+    "articleUrl": "https://en.wikipedia.org/wiki/Density_parameter",
+    "explanation": "In physical cosmology, Omega (Ω) denotes the cosmological density parameter, measuring the ratio of the total average energy density of the universe to the critical density."
+  },
+  {
+    "word": "ariel",
+    "song": "Under the Sea",
+    "artist": "Samuel E. Wright",
+    "spotify": "https://open.spotify.com/search/Under+the+Sea+Samuel+E.+Wright",
+    "apple": "https://music.apple.com/us/search?term=Under+the+Sea+Samuel+E.+Wright",
+    "youtube": "https://music.youtube.com/search?q=Under+the+Sea+Samuel+E.+Wright",
+    "articleUrl": "https://en.wikipedia.org/wiki/Ariel_(moon)",
+    "explanation": "Ariel is one of the five major moons of Uranus and has one of its brightest surfaces, with extensive fault canyons and smooth plains that hint at past cryovolcanic activity."
+  },
+  {
+    "word": "gauss",
+    "song": "Magnets",
+    "artist": "Disclosure ft. Lorde",
+    "spotify": "https://open.spotify.com/search/Magnets+Disclosure+ft.+Lorde",
+    "apple": "https://music.apple.com/us/search?term=Magnets+Disclosure+ft.+Lorde",
+    "youtube": "https://music.youtube.com/search?q=Magnets+Disclosure+ft.+Lorde",
+    "articleUrl": "https://en.wikipedia.org/wiki/Gauss_(unit)",
+    "explanation": "The gauss is a CGS unit of magnetic flux density (1 T = 10^4 G), frequently used by astrophysicists to quantify magnetic fields in stars, planets, and magnetars."
+  },
+  {
+    "word": "tesla",
+    "song": "Electric Love",
+    "artist": "BØRNS",
+    "spotify": "https://open.spotify.com/search/Electric+Love+B%C3%98RNS",
+    "apple": "https://music.apple.com/us/search?term=Electric+Love+B%C3%98RNS",
+    "youtube": "https://music.youtube.com/search?q=Electric+Love+B%C3%98RNS",
+    "articleUrl": "https://en.wikipedia.org/wiki/Tesla_(unit)",
+    "explanation": "The tesla is the SI unit of magnetic flux density, crucial in measuring the extreme magnetic fields of white dwarfs, neutron stars, and magnetars (up to 10^11 teslas)."
+  },
+  {
+    "word": "joule",
+    "song": "Energy",
+    "artist": "Drake",
+    "spotify": "https://open.spotify.com/search/Energy+Drake",
+    "apple": "https://music.apple.com/us/search?term=Energy+Drake",
+    "youtube": "https://music.youtube.com/search?q=Energy+Drake",
+    "articleUrl": "https://en.wikipedia.org/wiki/Joule",
+    "explanation": "The joule is the SI unit of energy and work, used across astrophysics to quantify radiation fluxes, kinetic energy of orbital impacts, and stellar luminosities."
   }
 ]

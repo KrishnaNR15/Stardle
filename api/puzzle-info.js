@@ -1,15 +1,18 @@
 const { getPuzzleInfo } = require('./_lib/stardleCore');
+const { newSessionToken, getClientIP, createLimiter } = require('./_lib/session');
+
+// Best-effort cap on fresh sessions per IP per day (a fresh session = a fresh set of guesses).
+const sessionLimited = createLimiter(24 * 60 * 60 * 1000, 10);
 
 module.exports = (req, res) => {
-  // CORS & Cache headers
+  // Cache headers
   res.setHeader('Content-Type', 'application/json');
   res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate');
-  res.setHeader('Access-Control-Allow-Origin', '*');
+  // Same-origin only: no CORS headers are sent.
 
   if (req.method === 'OPTIONS') {
-    res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
-    res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
-    return res.status ? res.status(200).end() : res.end();
+    res.statusCode = 204;
+    return res.end();
   }
 
   // Ensure HTTP 200 is set on standard Node http.ServerResponse as well as Express/Vercel res
@@ -17,6 +20,10 @@ module.exports = (req, res) => {
 
   try {
     const info = getPuzzleInfo();
+    // Hand out a signed session token unless this IP exhausted its daily allowance.
+    if (!info.error && !sessionLimited(getClientIP(req))) {
+      info.token = newSessionToken(info.date);
+    }
     if (typeof res.status === 'function' && typeof res.json === 'function') {
       return res.status(200).json(info);
     }

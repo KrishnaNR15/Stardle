@@ -59,6 +59,14 @@ Then visit [http://localhost:8000](http://localhost:8000).
 ### Vercel (Recommended)
 Push to GitHub and import the repository into Vercel. Vercel automatically deploys the frontend as static files and the `/api` directory as Serverless Functions with zero configuration. All data files in `api/_data/` are automatically protected.
 
+**Required:** set the `STARDLE_TOKEN_SECRET` environment variable (16+ random characters) in Vercel. It signs session tokens and seeds the secret daily word order; the API returns a 500 in production without it.
+
+## Tests
+
+```bash
+npm test
+```
+
 ## Credits
 
 - Gameplay foundation: [Wordle-Vanilla](https://github.com/doeixd/Wordle-Vanilla) by doeixd (educational Wordle clone).

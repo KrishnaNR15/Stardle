@@ -43,8 +43,7 @@ const localStorageGameState = () => {
 
     // If the saved state is from a previous day (or midnight passed), reset to a clean board!
     const recordedDate = parsed.date || lastPlayedDate;
-    const isStaleWord = parsed.wordle && parsed.wordle.toLowerCase() !== 'muons';
-    if ((recordedDate && recordedDate !== todayIST) || isStaleWord) {
+    if (recordedDate && recordedDate !== todayIST) {
       console.log('[Stardle] Clean board reset triggered (' + (recordedDate || 'today') + ' -> ' + todayIST + ').');
       const freshState = {
         ...defaultGameState,
@@ -169,12 +168,23 @@ async function enter() {
 
   isCheckingGuess = true;
   try {
-    const token = State.token || window.stardleToken || null;
-    const res = await fetch('/api/check-guess', {
+    const post = () => fetch('/api/check-guess', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ guess, token }),
+      body: JSON.stringify({ guess, token: State.token || window.stardleToken || null }),
     });
+    let res = await post();
+    if (res.status === 401) {
+      // Session missing/expired (e.g. midnight rollover): fetch a fresh one and retry once.
+      State.token = null;
+      window.stardleToken = null;
+      const info = await fetch('/api/puzzle-info').then(r => r.json()).catch(() => null);
+      if (info?.token) {
+        State.token = info.token;
+        window.stardleToken = info.token;
+        res = await post();
+      }
+    }
 
     if (!res.ok) {
       throw new Error(`Server returned status ${res.status}`);
