@@ -59,7 +59,7 @@ Then visit [http://localhost:8000](http://localhost:8000).
 ### Vercel (Recommended)
 Push to GitHub and import the repository into Vercel. Vercel automatically deploys the frontend as static files and the `/api` directory as Serverless Functions with zero configuration. All data files in `api/_data/` are automatically protected.
 
-**Required:** set the `STARDLE_TOKEN_SECRET` environment variable (16+ random characters) in Vercel. It signs session tokens and seeds the secret daily word order; the API returns a 500 in production without it.
+**Strongly recommended:** set the `STARDLE_TOKEN_SECRET` environment variable (16+ random characters) in Vercel. It signs session tokens and seeds the secret daily word order. If it is not set, the app falls back to a built-in secret that is public in this repository, so session tokens could be forged and the daily word order predicted.
 
 ## Tests
 

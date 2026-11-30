@@ -45,14 +45,23 @@ const server = http.createServer((req, res) => {
   }
 
   // Security: Block direct access to protected files
-  const normalized = path.normalize(pathname).replace(/^(\.\.[\/\\])+/, '');
+  let decodedPathname;
+  try {
+    decodedPathname = decodeURIComponent(pathname);
+  } catch (_) {
+    res.statusCode = 400;
+    res.setHeader('Content-Type', 'text/plain');
+    return res.end('400 Bad Request');
+  }
+
+  const normalized = path.normalize(decodedPathname).replace(/^[\/\\]+/, '').replace(/\\/g, '/');
   if (
     normalized.includes('api/_data') ||
     normalized.includes('api/_lib') ||
     normalized.endsWith('.csv') ||
     normalized.endsWith('.md') ||
     normalized.startsWith('.git') ||
-    ['/package.json', '/server.js', '/vercel.json'].includes(normalized)
+    ['package.json', 'server.js', 'vercel.json'].includes(normalized)
   ) {
     res.statusCode = 403;
     res.setHeader('Content-Type', 'text/plain');
@@ -60,7 +69,13 @@ const server = http.createServer((req, res) => {
   }
 
   // Static file serving
-  let filePath = path.join(ROOT, normalized === '/' ? 'index.html' : normalized);
+  const relativePath = normalized === '' ? 'index.html' : normalized;
+  const filePath = path.resolve(ROOT, relativePath);
+  if (filePath !== ROOT && !filePath.startsWith(ROOT + path.sep)) {
+    res.statusCode = 403;
+    res.setHeader('Content-Type', 'text/plain');
+    return res.end('Access Forbidden');
+  }
 
   fs.stat(filePath, (err, stats) => {
     if (err || !stats.isFile()) {
@@ -78,7 +93,11 @@ const server = http.createServer((req, res) => {
   });
 });
 
-server.listen(PORT, () => {
-  console.log(`[Stardle Backend Server] Listening at http://localhost:${PORT}`);
-});
+if (require.main === module) {
+  server.listen(PORT, () => {
+    console.log(`[Stardle Backend Server] Listening at http://localhost:${PORT}`);
+  });
+}
+
+module.exports = server;
 
