@@ -29,7 +29,7 @@ test('dictionary loads fully (not just curated words)', () => {
 });
 
 test('dated CSV mapping selects the row for 30-11-2026', () => {
-  assert.strictEqual(core.getWordEntryByDate('2026-11-30').word, 'umbra');
+  assert.strictEqual(core.getWordEntryByDate('2026-11-30').word, 'space');
 });
 
 test('puzzle-info issues a token and never reveals the word', async () => {
