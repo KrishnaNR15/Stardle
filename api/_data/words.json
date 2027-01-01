@@ -678,5 +678,915 @@
     "youtube": "https://music.youtube.com/search?q=Energy+Drake",
     "articleUrl": "https://en.wikipedia.org/wiki/Joule",
     "explanation": "The joule is the SI unit of energy and work, used across astrophysics to quantify radiation fluxes, kinetic energy of orbital impacts, and stellar luminosities."
+  },
+  {
+    "word": "dusty",
+    "song": "Sandstorm",
+    "artist": "Darude",
+    "spotify": "https://open.spotify.com/search/Sandstorm+Darude",
+    "apple": "https://music.apple.com/album/sandstorm/338349017?i=338349243",
+    "youtube": "https://music.youtube.com/search?q=Sandstorm+Darude",
+    "articleUrl": "https://en.wikipedia.org/wiki/Cosmic_dust",
+    "explanation": "Cosmic dust consists of tiny grains of solid matter floating between stars and planets. It dims distant starlight and provides the raw material from which rocky planets form."
+  },
+  {
+    "word": "glows",
+    "song": "Fireflies",
+    "artist": "Owl City",
+    "spotify": "https://open.spotify.com/search/Fireflies+Owl+City",
+    "apple": "https://music.apple.com/album/fireflies/1440782380?i=1440783289",
+    "youtube": "https://music.youtube.com/search?q=Fireflies+Owl+City",
+    "articleUrl": "https://en.wikipedia.org/wiki/Airglow",
+    "explanation": "Airglow is a faint glow emitted by Earth's upper atmosphere when atoms and molecules excited by sunlight release photons at night, visible from orbit as a thin luminous band."
+  },
+  {
+    "word": "cloud",
+    "song": "Both Sides Now",
+    "artist": "Joni Mitchell",
+    "spotify": "https://open.spotify.com/search/Both+Sides+Now+Joni+Mitchell",
+    "apple": "https://music.apple.com/album/both-sides-now/74769392?i=74769301",
+    "youtube": "https://music.youtube.com/search?q=Both+Sides+Now+Joni+Mitchell",
+    "articleUrl": "https://en.wikipedia.org/wiki/Molecular_cloud",
+    "explanation": "A molecular cloud is a cold, dense region of interstellar gas and dust. Stars are born when pockets inside these clouds collapse under their own gravity."
+  },
+  {
+    "word": "speed",
+    "song": "Don't Stop Me Now",
+    "artist": "Queen",
+    "spotify": "https://open.spotify.com/search/Don't+Stop+Me+Now+Queen",
+    "apple": "https://music.apple.com/album/dont-stop-me-now/6781079346?i=6781079518",
+    "youtube": "https://music.youtube.com/search?q=Don't+Stop+Me+Now+Queen",
+    "articleUrl": "https://en.wikipedia.org/wiki/Speed_of_light",
+    "explanation": "The speed of light in a vacuum is about 299,792 km/s. It is the cosmic speed limit: nothing carrying information can travel faster."
+  },
+  {
+    "word": "moons",
+    "song": "Satellite",
+    "artist": "Harry Styles",
+    "spotify": "https://open.spotify.com/search/Satellite+Harry+Styles",
+    "apple": "https://music.apple.com/album/satellite/1615584999?i=1615585100",
+    "youtube": "https://music.youtube.com/search?q=Satellite+Harry+Styles",
+    "articleUrl": "https://en.wikipedia.org/wiki/Natural_satellite",
+    "explanation": "Moons are natural satellites that orbit planets and dwarf planets. Saturn and Jupiter each have close to a hundred known moons."
+  },
+  {
+    "word": "frost",
+    "song": "Let It Go",
+    "artist": "Idina Menzel",
+    "spotify": "https://open.spotify.com/search/Let+It+Go+Idina+Menzel",
+    "apple": "https://music.apple.com/album/let-it-go/1440626755?i=1440626764",
+    "youtube": "https://music.youtube.com/search?q=Let+It+Go+Idina+Menzel",
+    "articleUrl": "https://en.wikipedia.org/wiki/Frost_line_(astrophysics)",
+    "explanation": "The frost line is the distance from a young star beyond which it is cold enough for water and other volatiles to freeze into solid ice grains, helping giant planets form."
+  },
+  {
+    "word": "metal",
+    "song": "Iron Man",
+    "artist": "Black Sabbath",
+    "spotify": "https://open.spotify.com/search/Iron+Man+Black+Sabbath",
+    "apple": "https://music.apple.com/album/iron-man/787834310?i=787845531",
+    "youtube": "https://music.youtube.com/search?q=Iron+Man+Black+Sabbath",
+    "articleUrl": "https://en.wikipedia.org/wiki/Metallicity",
+    "explanation": "In astronomy every element heavier than hydrogen and helium is called a \"metal\". A star's metallicity hints at its age and the generation it was born in."
+  },
+  {
+    "word": "waves",
+    "song": "Good Vibrations",
+    "artist": "The Beach Boys",
+    "spotify": "https://open.spotify.com/search/Good+Vibrations+The+Beach+Boys",
+    "apple": "https://music.apple.com/album/good-vibrations/1442864862?i=1442865074",
+    "youtube": "https://music.youtube.com/search?q=Good+Vibrations+The+Beach+Boys",
+    "articleUrl": "https://en.wikipedia.org/wiki/Gravitational_wave",
+    "explanation": "Gravitational waves are ripples in spacetime produced by accelerating masses such as merging black holes. LIGO first detected them directly in 2015."
+  },
+  {
+    "word": "storm",
+    "song": "Hurricane",
+    "artist": "Bob Dylan",
+    "spotify": "https://open.spotify.com/search/Hurricane+Bob+Dylan",
+    "apple": "https://music.apple.com/album/hurricane/157451373?i=157451654",
+    "youtube": "https://music.youtube.com/search?q=Hurricane+Bob+Dylan",
+    "articleUrl": "https://en.wikipedia.org/wiki/Great_Red_Spot",
+    "explanation": "Jupiter's Great Red Spot is a giant storm wider than Earth that has been raging for at least 190 years."
+  },
+  {
+    "word": "north",
+    "song": "Guiding Light",
+    "artist": "Mumford & Sons",
+    "spotify": "https://open.spotify.com/search/Guiding+Light+Mumford+%26+Sons",
+    "apple": "https://music.apple.com/album/guiding-light/1771720808?i=1771720810",
+    "youtube": "https://music.youtube.com/search?q=Guiding+Light+Mumford+%26+Sons",
+    "articleUrl": "https://en.wikipedia.org/wiki/Polaris",
+    "explanation": "Polaris, the North Star, sits almost directly above Earth's north rotational pole, so it barely moves in the sky and has guided navigators for centuries."
+  },
+  {
+    "word": "eagle",
+    "song": "Free Bird",
+    "artist": "Lynyrd Skynyrd",
+    "spotify": "https://open.spotify.com/search/Free+Bird+Lynyrd+Skynyrd",
+    "apple": "https://music.apple.com/album/free-bird/1440838012?i=1440838661",
+    "youtube": "https://music.youtube.com/search?q=Free+Bird+Lynyrd+Skynyrd",
+    "articleUrl": "https://en.wikipedia.org/wiki/Apollo_Lunar_Module_Eagle",
+    "explanation": "Eagle was the Apollo 11 lunar module that landed on the Moon on 20 July 1969, leading to the famous words \"The Eagle has landed\". The Eagle Nebula is also named after the bird."
+  },
+  {
+    "word": "ocean",
+    "song": "Riptide",
+    "artist": "Vance Joy",
+    "spotify": "https://open.spotify.com/search/Riptide+Vance+Joy",
+    "apple": "https://music.apple.com/album/riptide/1022164257?i=1022164261",
+    "youtube": "https://music.youtube.com/search?q=Riptide+Vance+Joy",
+    "articleUrl": "https://en.wikipedia.org/wiki/Ocean_world",
+    "explanation": "An ocean world is a planet or moon with a large body of liquid water. Jupiter's moon Europa and Saturn's moon Enceladus hide oceans beneath their icy crusts."
+  },
+  {
+    "word": "black",
+    "song": "The Sound of Silence",
+    "artist": "Simon & Garfunkel",
+    "spotify": "https://open.spotify.com/search/The+Sound+of+Silence+Simon+%26+Garfunkel",
+    "apple": "https://music.apple.com/album/the-sound-of-silence/192480256?i=192480260",
+    "youtube": "https://music.youtube.com/search?q=The+Sound+of+Silence+Simon+%26+Garfunkel",
+    "articleUrl": "https://en.wikipedia.org/wiki/Black_hole",
+    "explanation": "A black hole is a region of spacetime where gravity is so strong that nothing, not even light, can escape once it crosses the event horizon."
+  },
+  {
+    "word": "globe",
+    "song": "Big Big World",
+    "artist": "Emilia",
+    "spotify": "https://open.spotify.com/search/Big+Big+World+Emilia",
+    "apple": "https://music.apple.com/us/search?term=Big+Big+World+Emilia",
+    "youtube": "https://music.youtube.com/search?q=Big+Big+World+Emilia",
+    "articleUrl": "https://en.wikipedia.org/wiki/Spherical_Earth",
+    "explanation": "Planets and large moons are pulled into a nearly spherical globe by their own gravity. Ancient Greek astronomers worked out that Earth is round over 2,000 years ago."
+  },
+  {
+    "word": "force",
+    "song": "Push It",
+    "artist": "Salt-N-Pepa",
+    "spotify": "https://open.spotify.com/search/Push+It+Salt-N-Pepa",
+    "apple": "https://music.apple.com/album/push-it/1443010827?i=1443011388",
+    "youtube": "https://music.youtube.com/search?q=Push+It+Salt-N-Pepa",
+    "articleUrl": "https://en.wikipedia.org/wiki/Fundamental_interaction",
+    "explanation": "Physics knows four fundamental forces: gravity, electromagnetism, and the strong and weak nuclear forces. Gravity is the weakest but shapes the whole cosmos."
+  },
+  {
+    "word": "spots",
+    "song": "Walking on Sunshine",
+    "artist": "Katrina and the Waves",
+    "spotify": "https://open.spotify.com/search/Walking+on+Sunshine+Katrina+and+the+Waves",
+    "apple": "https://music.apple.com/album/walking-on-sunshine/280484143?i=280484151",
+    "youtube": "https://music.youtube.com/search?q=Walking+on+Sunshine+Katrina+and+the+Waves",
+    "articleUrl": "https://en.wikipedia.org/wiki/Sunspot",
+    "explanation": "Sunspots are darker, cooler patches on the Sun's surface caused by intense magnetic activity. Their number rises and falls over an 11-year solar cycle."
+  },
+  {
+    "word": "twins",
+    "song": "Mirrors",
+    "artist": "Justin Timberlake",
+    "spotify": "https://open.spotify.com/search/Mirrors+Justin+Timberlake",
+    "apple": "https://music.apple.com/album/mirrors/1441493446?i=1441493608",
+    "youtube": "https://music.youtube.com/search?q=Mirrors+Justin+Timberlake",
+    "articleUrl": "https://en.wikipedia.org/wiki/Gemini_(constellation)",
+    "explanation": "Gemini, \"the Twins\", is a zodiac constellation whose two brightest stars, Castor and Pollux, are named after twin brothers from Greek mythology."
+  },
+  {
+    "word": "plume",
+    "song": "Smoke Signals",
+    "artist": "Phoebe Bridgers",
+    "spotify": "https://open.spotify.com/search/Smoke+Signals+Phoebe+Bridgers",
+    "apple": "https://music.apple.com/us/search?term=Smoke+Signals+Phoebe+Bridgers",
+    "youtube": "https://music.youtube.com/search?q=Smoke+Signals+Phoebe+Bridgers",
+    "articleUrl": "https://en.wikipedia.org/wiki/Enceladus",
+    "explanation": "Saturn's moon Enceladus shoots plumes of water vapour and ice out of cracks near its south pole, hinting at a salty ocean underneath."
+  },
+  {
+    "word": "craft",
+    "song": "Major Tom (Coming Home)",
+    "artist": "Peter Schilling",
+    "spotify": "https://open.spotify.com/search/Major+Tom+(Coming+Home)+Peter+Schilling",
+    "apple": "https://music.apple.com/album/major-tom-coming-home/1816013429?i=1816014189",
+    "youtube": "https://music.youtube.com/search?q=Major+Tom+(Coming+Home)+Peter+Schilling",
+    "articleUrl": "https://en.wikipedia.org/wiki/Spacecraft",
+    "explanation": "A spacecraft is a vehicle built to fly in outer space, from crewed capsules and space stations to robotic probes that travel to distant planets."
+  },
+  {
+    "word": "holes",
+    "song": "Sucker",
+    "artist": "Jonas Brothers",
+    "spotify": "https://open.spotify.com/search/Sucker+Jonas+Brothers",
+    "apple": "https://music.apple.com/album/sucker/1461478261?i=1461478389",
+    "youtube": "https://music.youtube.com/search?q=Sucker+Jonas+Brothers",
+    "articleUrl": "https://en.wikipedia.org/wiki/Supermassive_black_hole",
+    "explanation": "Supermassive black holes, millions to billions of times the mass of the Sun, sit at the centres of most large galaxies, including Sagittarius A* in the Milky Way."
+  },
+  {
+    "word": "color",
+    "song": "Somewhere Over the Rainbow",
+    "artist": "Israel Kamakawiwo'ole",
+    "spotify": "https://open.spotify.com/search/Somewhere+Over+the+Rainbow+Israel+Kamakawiwo'ole",
+    "apple": "https://music.apple.com/album/somewhere-over-the-rainbow/6920402?i=6920394",
+    "youtube": "https://music.youtube.com/search?q=Somewhere+Over+the+Rainbow+Israel+Kamakawiwo'ole",
+    "articleUrl": "https://en.wikipedia.org/wiki/Color_index",
+    "explanation": "A star's colour tells us its temperature: red stars are cooler (around 3,000 K) while blue stars are much hotter (over 10,000 K)."
+  },
+  {
+    "word": "rocky",
+    "song": "Like a Stone",
+    "artist": "Audioslave",
+    "spotify": "https://open.spotify.com/search/Like+a+Stone+Audioslave",
+    "apple": "https://music.apple.com/album/like-a-stone/208294748?i=208294873",
+    "youtube": "https://music.youtube.com/search?q=Like+a+Stone+Audioslave",
+    "articleUrl": "https://en.wikipedia.org/wiki/Terrestrial_planet",
+    "explanation": "Rocky (terrestrial) planets such as Mercury, Venus, Earth and Mars are made mostly of silicate rock and metal, with a solid surface you could stand on."
+  },
+  {
+    "word": "volts",
+    "song": "Electric Avenue",
+    "artist": "Eddy Grant",
+    "spotify": "https://open.spotify.com/search/Electric+Avenue+Eddy+Grant",
+    "apple": "https://music.apple.com/album/electric-avenue/1716567637?i=1716567638",
+    "youtube": "https://music.youtube.com/search?q=Electric+Avenue+Eddy+Grant",
+    "articleUrl": "https://en.wikipedia.org/wiki/Volt",
+    "explanation": "The volt is the SI unit of electric potential. Lightning on Earth and Jupiter can involve hundreds of millions of volts."
+  },
+  {
+    "word": "trail",
+    "song": "Follow Me",
+    "artist": "Uncle Kracker",
+    "spotify": "https://open.spotify.com/search/Follow+Me+Uncle+Kracker",
+    "apple": "https://music.apple.com/album/follow-me/262070951?i=262071200",
+    "youtube": "https://music.youtube.com/search?q=Follow+Me+Uncle+Kracker",
+    "articleUrl": "https://en.wikipedia.org/wiki/Star_trail",
+    "explanation": "Star trails are long-exposure photos in which stars draw arcs across the sky, revealing Earth's rotation around its axis."
+  },
+  {
+    "word": "horse",
+    "song": "Old Town Road",
+    "artist": "Lil Nas X",
+    "spotify": "https://open.spotify.com/search/Old+Town+Road+Lil+Nas+X",
+    "apple": "https://music.apple.com/album/old-town-road/1468166325?i=1468166468",
+    "youtube": "https://music.youtube.com/search?q=Old+Town+Road+Lil+Nas+X",
+    "articleUrl": "https://en.wikipedia.org/wiki/Horsehead_Nebula",
+    "explanation": "The Horsehead Nebula is a dark cloud of dust in Orion whose silhouette looks like a horse's head against the glowing gas behind it."
+  },
+  {
+    "word": "water",
+    "song": "Drops of Jupiter",
+    "artist": "Train",
+    "spotify": "https://open.spotify.com/search/Drops+of+Jupiter+Train",
+    "apple": "https://music.apple.com/album/drops-of-jupiter/153444569?i=153444846",
+    "youtube": "https://music.youtube.com/search?q=Drops+of+Jupiter+Train",
+    "articleUrl": "https://en.wikipedia.org/wiki/Extraterrestrial_liquid_water",
+    "explanation": "Water has been found all over the Solar System: ice caps on Mars, frozen craters on the Moon, and vast oceans hidden under the crusts of icy moons."
+  },
+  {
+    "word": "image",
+    "song": "Kodachrome",
+    "artist": "Paul Simon",
+    "spotify": "https://open.spotify.com/search/Kodachrome+Paul+Simon",
+    "apple": "https://music.apple.com/album/kodachrome/380625640?i=380625660",
+    "youtube": "https://music.youtube.com/search?q=Kodachrome+Paul+Simon",
+    "articleUrl": "https://en.wikipedia.org/wiki/Astrophotography",
+    "explanation": "Astrophotography captures images of the night sky. Long exposures and stacking reveal faint galaxies and nebulae that the eye cannot see."
+  },
+  {
+    "word": "cycle",
+    "song": "Circle of Life",
+    "artist": "Elton John",
+    "spotify": "https://open.spotify.com/search/Circle+of+Life+Elton+John",
+    "apple": "https://music.apple.com/album/circle-of-life/1440922045?i=1440922869",
+    "youtube": "https://music.youtube.com/search?q=Circle+of+Life+Elton+John",
+    "articleUrl": "https://en.wikipedia.org/wiki/Solar_cycle",
+    "explanation": "The solar cycle is the roughly 11-year rise and fall of the Sun's magnetic activity, tracked through sunspots, flares and auroras."
+  },
+  {
+    "word": "ghost",
+    "song": "Spooky",
+    "artist": "Dusty Springfield",
+    "spotify": "https://open.spotify.com/search/Spooky+Dusty+Springfield",
+    "apple": "https://music.apple.com/album/spooky/98412728?i=98411743",
+    "youtube": "https://music.youtube.com/search?q=Spooky+Dusty+Springfield",
+    "articleUrl": "https://en.wikipedia.org/wiki/Neutrino",
+    "explanation": "Neutrinos are nicknamed \"ghost particles\": trillions pass through your body every second, barely interacting with anything."
+  },
+  {
+    "word": "shine",
+    "song": "Diamonds",
+    "artist": "Rihanna",
+    "spotify": "https://open.spotify.com/search/Diamonds+Rihanna",
+    "apple": "https://music.apple.com/album/diamonds/1444320940?i=1444321282",
+    "youtube": "https://music.youtube.com/search?q=Diamonds+Rihanna",
+    "articleUrl": "https://en.wikipedia.org/wiki/Stellar_nucleosynthesis",
+    "explanation": "Stars shine by nuclear fusion in their cores, turning lighter elements into heavier ones and releasing huge amounts of energy as light."
+  },
+  {
+    "word": "dunes",
+    "song": "Desert Rose",
+    "artist": "Sting",
+    "spotify": "https://open.spotify.com/search/Desert+Rose+Sting",
+    "apple": "https://music.apple.com/album/desert-rose/1440863519?i=1440863652",
+    "youtube": "https://music.youtube.com/search?q=Desert+Rose+Sting",
+    "articleUrl": "https://en.wikipedia.org/wiki/Dune",
+    "explanation": "Wind-blown sand dunes exist on Mars, Venus, Saturn's moon Titan and even Pluto, not just on Earth."
+  },
+  {
+    "word": "event",
+    "song": "Hotel California",
+    "artist": "Eagles",
+    "spotify": "https://open.spotify.com/search/Hotel+California+Eagles",
+    "apple": "https://music.apple.com/album/hotel-california/635770200?i=635770202",
+    "youtube": "https://music.youtube.com/search?q=Hotel+California+Eagles",
+    "articleUrl": "https://en.wikipedia.org/wiki/Event_horizon",
+    "explanation": "The event horizon is a black hole's point of no return: once anything crosses it, escape would require travelling faster than light."
+  },
+  {
+    "word": "watts",
+    "song": "Power",
+    "artist": "Kanye West",
+    "spotify": "https://open.spotify.com/search/Power+Kanye+West",
+    "apple": "https://music.apple.com/album/power/1443160553?i=1443160563",
+    "youtube": "https://music.youtube.com/search?q=Power+Kanye+West",
+    "articleUrl": "https://en.wikipedia.org/wiki/Watt",
+    "explanation": "The watt is the SI unit of power. The Sun puts out about 3.8 × 10^26 watts, a value astronomers call its luminosity."
+  },
+  {
+    "word": "crown",
+    "song": "Kings & Queens",
+    "artist": "Ava Max",
+    "spotify": "https://open.spotify.com/search/Kings+%26+Queens+Ava+Max",
+    "apple": "https://music.apple.com/album/kings-queens/1538214602?i=1538214605",
+    "youtube": "https://music.youtube.com/search?q=Kings+%26+Queens+Ava+Max",
+    "articleUrl": "https://en.wikipedia.org/wiki/Corona_Borealis",
+    "explanation": "Corona Borealis, the Northern Crown, is a small semicircle of stars. The Sun's corona is also named after the Latin word for crown."
+  },
+  {
+    "word": "tails",
+    "song": "Heads Will Roll",
+    "artist": "Yeah Yeah Yeahs",
+    "spotify": "https://open.spotify.com/search/Heads+Will+Roll+Yeah+Yeah+Yeahs",
+    "apple": "https://music.apple.com/album/heads-will-roll/1440771833?i=1440771850",
+    "youtube": "https://music.youtube.com/search?q=Heads+Will+Roll+Yeah+Yeah+Yeahs",
+    "articleUrl": "https://en.wikipedia.org/wiki/Comet_tail",
+    "explanation": "Comets grow two tails near the Sun: a curved dust tail and a straight ion tail, both always pointing away from the Sun."
+  },
+  {
+    "word": "argon",
+    "song": "Every Breath You Take",
+    "artist": "The Police",
+    "spotify": "https://open.spotify.com/search/Every+Breath+You+Take+The+Police",
+    "apple": "https://music.apple.com/album/every-breath-you-take/1440882817?i=1440882897",
+    "youtube": "https://music.youtube.com/search?q=Every+Breath+You+Take+The+Police",
+    "articleUrl": "https://en.wikipedia.org/wiki/Argon",
+    "explanation": "Argon is a noble gas that makes up almost 1% of the air you breathe. It is also found in the thin atmospheres of Mars and the Moon."
+  },
+  {
+    "word": "float",
+    "song": "Levitating",
+    "artist": "Dua Lipa",
+    "spotify": "https://open.spotify.com/search/Levitating+Dua+Lipa",
+    "apple": "https://music.apple.com/album/levitating/1538003494?i=1538003843",
+    "youtube": "https://music.youtube.com/search?q=Levitating+Dua+Lipa",
+    "articleUrl": "https://en.wikipedia.org/wiki/Weightlessness",
+    "explanation": "Astronauts float on the ISS not because gravity is missing but because they are in constant free fall around Earth."
+  },
+  {
+    "word": "chart",
+    "song": "Lost",
+    "artist": "Frank Ocean",
+    "spotify": "https://open.spotify.com/search/Lost+Frank+Ocean",
+    "apple": "https://music.apple.com/us/search?term=Lost+Frank+Ocean",
+    "youtube": "https://music.youtube.com/search?q=Lost+Frank+Ocean",
+    "articleUrl": "https://en.wikipedia.org/wiki/Star_chart",
+    "explanation": "A star chart is a map of the night sky that astronomers and navigators use to find stars, constellations and other celestial objects."
+  },
+  {
+    "word": "blast",
+    "song": "Boom Boom Pow",
+    "artist": "Black Eyed Peas",
+    "spotify": "https://open.spotify.com/search/Boom+Boom+Pow+Black+Eyed+Peas",
+    "apple": "https://music.apple.com/album/boom-boom-pow/1443059530?i=1443060256",
+    "youtube": "https://music.youtube.com/search?q=Boom+Boom+Pow+Black+Eyed+Peas",
+    "articleUrl": "https://en.wikipedia.org/wiki/Supernova",
+    "explanation": "A supernova is the blast of a dying star. For a few weeks it can outshine an entire galaxy, scattering heavy elements into space."
+  },
+  {
+    "word": "field",
+    "song": "Magnetic",
+    "artist": "ILLIT",
+    "spotify": "https://open.spotify.com/search/Magnetic+ILLIT",
+    "apple": "https://music.apple.com/album/magnetic/1734500886?i=1734500896",
+    "youtube": "https://music.youtube.com/search?q=Magnetic+ILLIT",
+    "articleUrl": "https://en.wikipedia.org/wiki/Earth%27s_magnetic_field",
+    "explanation": "Earth's magnetic field, generated by molten iron in the outer core, shields the planet from the solar wind and cosmic rays."
+  },
+  {
+    "word": "milky",
+    "song": "Cream",
+    "artist": "Prince",
+    "spotify": "https://open.spotify.com/search/Cream+Prince",
+    "apple": "https://music.apple.com/album/cream/1544295349?i=1544295354",
+    "youtube": "https://music.youtube.com/search?q=Cream+Prince",
+    "articleUrl": "https://en.wikipedia.org/wiki/Milky_Way",
+    "explanation": "The Milky Way is our home galaxy: a barred spiral containing 100 to 400 billion stars. Its name comes from the milky band of light it makes across the sky."
+  },
+  {
+    "word": "outer",
+    "song": "Far Away",
+    "artist": "Nickelback",
+    "spotify": "https://open.spotify.com/search/Far+Away+Nickelback",
+    "apple": "https://music.apple.com/album/far-away/214403406?i=214403586",
+    "youtube": "https://music.youtube.com/search?q=Far+Away+Nickelback",
+    "articleUrl": "https://en.wikipedia.org/wiki/Outer_space",
+    "explanation": "Outer space is commonly said to begin at the Kármán line, 100 km above sea level. The outer planets are Jupiter, Saturn, Uranus and Neptune."
+  },
+  {
+    "word": "scope",
+    "song": "I Can See Clearly Now",
+    "artist": "Johnny Nash",
+    "spotify": "https://open.spotify.com/search/I+Can+See+Clearly+Now+Johnny+Nash",
+    "apple": "https://music.apple.com/album/i-can-see-clearly-now/217272795?i=217273922",
+    "youtube": "https://music.youtube.com/search?q=I+Can+See+Clearly+Now+Johnny+Nash",
+    "articleUrl": "https://en.wikipedia.org/wiki/Telescope",
+    "explanation": "A telescope collects and focuses light to make distant objects look brighter and clearer. Galileo first pointed one at the sky in 1609."
+  },
+  {
+    "word": "white",
+    "song": "Snow (Hey Oh)",
+    "artist": "Red Hot Chili Peppers",
+    "spotify": "https://open.spotify.com/search/Snow+(Hey+Oh)+Red+Hot+Chili+Peppers",
+    "apple": "https://music.apple.com/album/snow-hey-oh/207928114?i=207928116",
+    "youtube": "https://music.youtube.com/search?q=Snow+(Hey+Oh)+Red+Hot+Chili+Peppers",
+    "articleUrl": "https://en.wikipedia.org/wiki/White_dwarf",
+    "explanation": "A white dwarf is the hot, dense core left behind when a Sun-like star dies: about the size of Earth but with roughly the mass of the Sun."
+  },
+  {
+    "word": "birth",
+    "song": "Born This Way",
+    "artist": "Lady Gaga",
+    "spotify": "https://open.spotify.com/search/Born+This+Way+Lady+Gaga",
+    "apple": "https://music.apple.com/album/born-this-way/1440857161?i=1440857424",
+    "youtube": "https://music.youtube.com/search?q=Born+This+Way+Lady+Gaga",
+    "articleUrl": "https://en.wikipedia.org/wiki/Star_formation",
+    "explanation": "Star birth happens when dense clumps in gas clouds collapse under gravity until their cores become hot enough to start nuclear fusion."
+  },
+  {
+    "word": "pairs",
+    "song": "Better Together",
+    "artist": "Jack Johnson",
+    "spotify": "https://open.spotify.com/search/Better+Together+Jack+Johnson",
+    "apple": "https://music.apple.com/album/better-together/1440857781?i=1440857786",
+    "youtube": "https://music.youtube.com/search?q=Better+Together+Jack+Johnson",
+    "articleUrl": "https://en.wikipedia.org/wiki/Binary_star",
+    "explanation": "Many stars come in pairs called binary stars, two stars orbiting a shared centre of mass. Over half of Sun-like stars have a partner."
+  },
+  {
+    "word": "vapor",
+    "song": "Steam",
+    "artist": "Peter Gabriel",
+    "spotify": "https://open.spotify.com/search/Steam+Peter+Gabriel",
+    "apple": "https://music.apple.com/album/steam/987396877?i=987396900",
+    "youtube": "https://music.youtube.com/search?q=Steam+Peter+Gabriel",
+    "articleUrl": "https://en.wikipedia.org/wiki/Water_vapor",
+    "explanation": "Water vapour has been detected in the atmospheres of exoplanets and in the plumes of icy moons, making it a key clue in the search for habitable worlds."
+  },
+  {
+    "word": "robot",
+    "song": "Computer Love",
+    "artist": "Kraftwerk",
+    "spotify": "https://open.spotify.com/search/Computer+Love+Kraftwerk",
+    "apple": "https://music.apple.com/album/computer-love/830083942?i=830083954",
+    "youtube": "https://music.youtube.com/search?q=Computer+Love+Kraftwerk",
+    "articleUrl": "https://en.wikipedia.org/wiki/Robotic_spacecraft",
+    "explanation": "Robotic spacecraft and rovers explore places too far or too dangerous for humans, from the Voyager probes to the Perseverance rover on Mars."
+  },
+  {
+    "word": "delta",
+    "song": "A Change Is Gonna Come",
+    "artist": "Sam Cooke",
+    "spotify": "https://open.spotify.com/search/A+Change+Is+Gonna+Come+Sam+Cooke",
+    "apple": "https://music.apple.com/album/a-change-is-gonna-come/1440495264?i=1440495265",
+    "youtube": "https://music.youtube.com/search?q=A+Change+Is+Gonna+Come+Sam+Cooke",
+    "articleUrl": "https://en.wikipedia.org/wiki/Delta-v",
+    "explanation": "Delta-v (\"change in velocity\") is the budget of speed changes a spacecraft needs for manoeuvres. It decides how much fuel a mission must carry."
+  },
+  {
+    "word": "beams",
+    "song": "Headlights",
+    "artist": "Eminem",
+    "spotify": "https://open.spotify.com/search/Headlights+Eminem",
+    "apple": "https://music.apple.com/album/headlights-feat-nate-ruess/1440862900?i=1440864500",
+    "youtube": "https://music.youtube.com/search?q=Headlights+Eminem",
+    "articleUrl": "https://en.wikipedia.org/wiki/Astrophysical_jet",
+    "explanation": "Pulsars and active black holes fire narrow beams (jets) of particles and radiation into space at close to the speed of light."
+  },
+  {
+    "word": "atlas",
+    "song": "Carry On Wayward Son",
+    "artist": "Kansas",
+    "spotify": "https://open.spotify.com/search/Carry+On+Wayward+Son+Kansas",
+    "apple": "https://music.apple.com/album/carry-on-wayward-son/190655957?i=190655992",
+    "youtube": "https://music.youtube.com/search?q=Carry+On+Wayward+Son+Kansas",
+    "articleUrl": "https://en.wikipedia.org/wiki/Atlas_(moon)",
+    "explanation": "Atlas is a small moon of Saturn shaped like a flying saucer. It is named after the Titan who held up the sky, a name also given to star atlases and rockets."
+  },
+  {
+    "word": "halos",
+    "song": "Angel",
+    "artist": "Shaggy",
+    "spotify": "https://open.spotify.com/search/Angel+Shaggy",
+    "apple": "https://music.apple.com/album/angel/1039447290?i=1039447758",
+    "youtube": "https://music.youtube.com/search?q=Angel+Shaggy",
+    "articleUrl": "https://en.wikipedia.org/wiki/Galactic_halo",
+    "explanation": "A galactic halo is the huge roughly spherical region around a galaxy, filled with old stars, globular clusters and invisible dark matter."
+  },
+  {
+    "word": "brown",
+    "song": "Chocolate",
+    "artist": "The 1975",
+    "spotify": "https://open.spotify.com/search/Chocolate+The+1975",
+    "apple": "https://music.apple.com/album/chocolate/1440818989?i=1440819003",
+    "youtube": "https://music.youtube.com/search?q=Chocolate+The+1975",
+    "articleUrl": "https://en.wikipedia.org/wiki/Brown_dwarf",
+    "explanation": "Brown dwarfs are \"failed stars\": too heavy to be planets but too light to sustain hydrogen fusion like a true star."
+  },
+  {
+    "word": "quake",
+    "song": "Whole Lotta Shakin' Goin' On",
+    "artist": "Jerry Lee Lewis",
+    "spotify": "https://open.spotify.com/search/Whole+Lotta+Shakin'+Goin'+On+Jerry+Lee+Lewis",
+    "apple": "https://music.apple.com/album/whole-lotta-shakin-goin-on/1454735027?i=1454735252",
+    "youtube": "https://music.youtube.com/search?q=Whole+Lotta+Shakin'+Goin'+On+Jerry+Lee+Lewis",
+    "articleUrl": "https://en.wikipedia.org/wiki/Moonquake",
+    "explanation": "Quakes are not just an Earth thing: Apollo seismometers recorded moonquakes, NASA's InSight lander detected marsquakes, and neutron stars suffer starquakes."
+  },
+  {
+    "word": "noise",
+    "song": "Pump Up the Volume",
+    "artist": "M|A|R|R|S",
+    "spotify": "https://open.spotify.com/search/Pump+Up+the+Volume+M%7CA%7CR%7CR%7CS",
+    "apple": "https://music.apple.com/album/pump-up-the-volume/444909068?i=444909122",
+    "youtube": "https://music.youtube.com/search?q=Pump+Up+the+Volume+M%7CA%7CR%7CR%7CS",
+    "articleUrl": "https://en.wikipedia.org/wiki/Cosmic_microwave_background",
+    "explanation": "In 1965 two radio engineers could not get rid of a faint noise in their antenna. It turned out to be the cosmic microwave background, the afterglow of the Big Bang."
+  },
+  {
+    "word": "poles",
+    "song": "Opposites Attract",
+    "artist": "Paula Abdul",
+    "spotify": "https://open.spotify.com/search/Opposites+Attract+Paula+Abdul",
+    "apple": "https://music.apple.com/album/opposites-attract/723699799?i=723700277",
+    "youtube": "https://music.youtube.com/search?q=Opposites+Attract+Paula+Abdul",
+    "articleUrl": "https://en.wikipedia.org/wiki/Poles_of_astronomical_bodies",
+    "explanation": "Planets have geographic poles, set by their spin axis, and magnetic poles, which do not line up exactly and can even flip over time."
+  },
+  {
+    "word": "pilot",
+    "song": "Learning to Fly",
+    "artist": "Tom Petty and the Heartbreakers",
+    "spotify": "https://open.spotify.com/search/Learning+to+Fly+Tom+Petty+and+the+Heartbreakers",
+    "apple": "https://music.apple.com/album/learning-to-fly/1440821504?i=1440821514",
+    "youtube": "https://music.youtube.com/search?q=Learning+to+Fly+Tom+Petty+and+the+Heartbreakers",
+    "articleUrl": "https://en.wikipedia.org/wiki/Astronaut",
+    "explanation": "Many early astronauts were military test pilots. Today astronauts train for years to fly spacecraft and live aboard the International Space Station."
+  },
+  {
+    "word": "gases",
+    "song": "Bubbly",
+    "artist": "Colbie Caillat",
+    "spotify": "https://open.spotify.com/search/Bubbly+Colbie+Caillat",
+    "apple": "https://music.apple.com/album/bubbly/1440745265?i=1440745635",
+    "youtube": "https://music.youtube.com/search?q=Bubbly+Colbie+Caillat",
+    "articleUrl": "https://en.wikipedia.org/wiki/Gas_giant",
+    "explanation": "Gas giants such as Jupiter and Saturn are made mostly of hydrogen and helium gases, with no solid surface to land on."
+  },
+  {
+    "word": "years",
+    "song": "Time After Time",
+    "artist": "Cyndi Lauper",
+    "spotify": "https://open.spotify.com/search/Time+After+Time+Cyndi+Lauper",
+    "apple": "https://music.apple.com/album/time-after-time/400603643?i=400603695",
+    "youtube": "https://music.youtube.com/search?q=Time+After+Time+Cyndi+Lauper",
+    "articleUrl": "https://en.wikipedia.org/wiki/Light-year",
+    "explanation": "A light-year is a distance, not a time: how far light travels in one year, about 9.46 trillion kilometres."
+  },
+  {
+    "word": "blood",
+    "song": "Total Eclipse of the Heart",
+    "artist": "Bonnie Tyler",
+    "spotify": "https://open.spotify.com/search/Total+Eclipse+of+the+Heart+Bonnie+Tyler",
+    "apple": "https://music.apple.com/album/total-eclipse-of-the-heart/1504111277?i=1504111288",
+    "youtube": "https://music.youtube.com/search?q=Total+Eclipse+of+the+Heart+Bonnie+Tyler",
+    "articleUrl": "https://en.wikipedia.org/wiki/Lunar_eclipse",
+    "explanation": "A \"blood moon\" happens during a total lunar eclipse, when sunlight bent through Earth's atmosphere turns the Moon a coppery red."
+  },
+  {
+    "word": "belts",
+    "song": "Stuck in the Middle with You",
+    "artist": "Stealers Wheel",
+    "spotify": "https://open.spotify.com/search/Stuck+in+the+Middle+with+You+Stealers+Wheel",
+    "apple": "https://music.apple.com/album/stuck-in-the-middle-with-you/1440847276?i=1440847524",
+    "youtube": "https://music.youtube.com/search?q=Stuck+in+the+Middle+with+You+Stealers+Wheel",
+    "articleUrl": "https://en.wikipedia.org/wiki/Asteroid_belt",
+    "explanation": "The asteroid belt is a ring of rocky bodies between Mars and Jupiter. Its largest member is the dwarf planet Ceres. Orion's Belt is a different kind of belt: three bright stars in a row."
+  },
+  {
+    "word": "winds",
+    "song": "Breezeblocks",
+    "artist": "alt-J",
+    "spotify": "https://open.spotify.com/search/Breezeblocks+alt-J",
+    "apple": "https://music.apple.com/album/breezeblocks/558262493?i=558262504",
+    "youtube": "https://music.youtube.com/search?q=Breezeblocks+alt-J",
+    "articleUrl": "https://en.wikipedia.org/wiki/Solar_wind",
+    "explanation": "The solar wind is a constant stream of charged particles blowing out from the Sun. When it hits Earth's magnetic field it can light up auroras."
+  },
+  {
+    "word": "crabs",
+    "song": "Rock Lobster",
+    "artist": "The B-52's",
+    "spotify": "https://open.spotify.com/search/Rock+Lobster+The+B-52's",
+    "apple": "https://music.apple.com/album/rock-lobster/983126000?i=983126008",
+    "youtube": "https://music.youtube.com/search?q=Rock+Lobster+The+B-52's",
+    "articleUrl": "https://en.wikipedia.org/wiki/Crab_Nebula",
+    "explanation": "The Crab Nebula is the remains of a supernova seen by astronomers in 1054 AD. A rapidly spinning pulsar sits at its heart."
+  },
+  {
+    "word": "array",
+    "song": "We Are Family",
+    "artist": "Sister Sledge",
+    "spotify": "https://open.spotify.com/search/We+Are+Family+Sister+Sledge",
+    "apple": "https://music.apple.com/album/we-are-family/121052821?i=121052796",
+    "youtube": "https://music.youtube.com/search?q=We+Are+Family+Sister+Sledge",
+    "articleUrl": "https://en.wikipedia.org/wiki/Very_Large_Array",
+    "explanation": "A telescope array links many dishes together to act like one giant telescope, such as the Very Large Array in New Mexico or ALMA in Chile."
+  },
+  {
+    "word": "drake",
+    "song": "Hello",
+    "artist": "Adele",
+    "spotify": "https://open.spotify.com/search/Hello+Adele",
+    "apple": "https://music.apple.com/album/hello/1544494115?i=1544494392",
+    "youtube": "https://music.youtube.com/search?q=Hello+Adele",
+    "articleUrl": "https://en.wikipedia.org/wiki/Drake_equation",
+    "explanation": "The Drake equation, written by Frank Drake in 1961, estimates how many civilisations in our galaxy might be able to communicate with us."
+  },
+  {
+    "word": "oxide",
+    "song": "Rusty Cage",
+    "artist": "Soundgarden",
+    "spotify": "https://open.spotify.com/search/Rusty+Cage+Soundgarden",
+    "apple": "https://music.apple.com/album/rusty-cage/1440885542?i=1440885671",
+    "youtube": "https://music.youtube.com/search?q=Rusty+Cage+Soundgarden",
+    "articleUrl": "https://en.wikipedia.org/wiki/Mars_surface_color",
+    "explanation": "Mars is red because its dusty surface is rich in iron oxide, the same compound as rust."
+  },
+  {
+    "word": "curve",
+    "song": "Bent",
+    "artist": "Matchbox Twenty",
+    "spotify": "https://open.spotify.com/search/Bent+Matchbox+Twenty",
+    "apple": "https://music.apple.com/album/bent/579997746?i=579997975",
+    "youtube": "https://music.youtube.com/search?q=Bent+Matchbox+Twenty",
+    "articleUrl": "https://en.wikipedia.org/wiki/General_relativity",
+    "explanation": "Einstein's general relativity says mass curves spacetime, and that curvature is what we feel as gravity. Light bends as it passes massive objects."
+  },
+  {
+    "word": "charm",
+    "song": "Lucky",
+    "artist": "Britney Spears",
+    "spotify": "https://open.spotify.com/search/Lucky+Britney+Spears",
+    "apple": "https://music.apple.com/album/lucky/267954486?i=267954592",
+    "youtube": "https://music.youtube.com/search?q=Lucky+Britney+Spears",
+    "articleUrl": "https://en.wikipedia.org/wiki/Charm_quark",
+    "explanation": "The charm quark is one of the six \"flavours\" of quark. Its discovery in 1974 helped confirm the Standard Model of particle physics."
+  },
+  {
+    "word": "mount",
+    "song": "The Climb",
+    "artist": "Miley Cyrus",
+    "spotify": "https://open.spotify.com/search/The+Climb+Miley+Cyrus",
+    "apple": "https://music.apple.com/album/the-climb/1440632617?i=1440632860",
+    "youtube": "https://music.youtube.com/search?q=The+Climb+Miley+Cyrus",
+    "articleUrl": "https://en.wikipedia.org/wiki/Olympus_Mons",
+    "explanation": "Olympus Mons on Mars is the tallest known volcano and mountain in the Solar System, rising about 22 km, nearly 2.5 times the height of Everest."
+  },
+  {
+    "word": "voids",
+    "song": "Nothing Compares 2 U",
+    "artist": "Sinéad O'Connor",
+    "spotify": "https://open.spotify.com/search/Nothing+Compares+2+U+Sin%C3%A9ad+O'Connor",
+    "apple": "https://music.apple.com/album/nothing-compares-2-u/1629185300?i=1629185307",
+    "youtube": "https://music.youtube.com/search?q=Nothing+Compares+2+U+Sin%C3%A9ad+O'Connor",
+    "articleUrl": "https://en.wikipedia.org/wiki/Void_(astronomy)",
+    "explanation": "Cosmic voids are vast, nearly empty regions between the filaments of galaxies, some stretching hundreds of millions of light-years across."
+  },
+  {
+    "word": "laika",
+    "song": "Who Let the Dogs Out",
+    "artist": "Baha Men",
+    "spotify": "https://open.spotify.com/search/Who+Let+the+Dogs+Out+Baha+Men",
+    "apple": "https://music.apple.com/album/who-let-the-dogs-out/723351610?i=723351644",
+    "youtube": "https://music.youtube.com/search?q=Who+Let+the+Dogs+Out+Baha+Men",
+    "articleUrl": "https://en.wikipedia.org/wiki/Laika",
+    "explanation": "Laika was a Soviet space dog who became the first animal to orbit Earth, aboard Sputnik 2 in November 1957."
+  },
+  {
+    "word": "blink",
+    "song": "Flicker",
+    "artist": "Niall Horan",
+    "spotify": "https://open.spotify.com/search/Flicker+Niall+Horan",
+    "apple": "https://music.apple.com/album/flicker/1440917638?i=1440918033",
+    "youtube": "https://music.youtube.com/search?q=Flicker+Niall+Horan",
+    "articleUrl": "https://en.wikipedia.org/wiki/Twinkling",
+    "explanation": "Stars twinkle (astronomers say scintillate) because turbulence in Earth's atmosphere bends their light in rapidly changing ways."
+  },
+  {
+    "word": "month",
+    "song": "September",
+    "artist": "Earth, Wind & Fire",
+    "spotify": "https://open.spotify.com/search/September+Earth%2C+Wind+%26+Fire",
+    "apple": "https://music.apple.com/album/september/1456623332?i=1456623340",
+    "youtube": "https://music.youtube.com/search?q=September+Earth%2C+Wind+%26+Fire",
+    "articleUrl": "https://en.wikipedia.org/wiki/Lunar_month",
+    "explanation": "The word \"month\" comes from the Moon. A lunar month, from one new Moon to the next, lasts about 29.5 days."
+  },
+  {
+    "word": "focal",
+    "song": "Blurry",
+    "artist": "Puddle of Mudd",
+    "spotify": "https://open.spotify.com/search/Blurry+Puddle+of+Mudd",
+    "apple": "https://music.apple.com/album/blurry/1450664881?i=1450664888",
+    "youtube": "https://music.youtube.com/search?q=Blurry+Puddle+of+Mudd",
+    "articleUrl": "https://en.wikipedia.org/wiki/Focal_length",
+    "explanation": "A telescope's focal length is the distance over which it brings light to a focus. Combined with the eyepiece it sets the magnification."
+  },
+  {
+    "word": "amino",
+    "song": "Lego House",
+    "artist": "Ed Sheeran",
+    "spotify": "https://open.spotify.com/search/Lego+House+Ed+Sheeran",
+    "apple": "https://music.apple.com/album/lego-house/448213992?i=448214023",
+    "youtube": "https://music.youtube.com/search?q=Lego+House+Ed+Sheeran",
+    "articleUrl": "https://en.wikipedia.org/wiki/Amino_acid",
+    "explanation": "Amino acids, the building blocks of proteins, have been found in meteorites and in samples from asteroids Ryugu and Bennu."
+  },
+  {
+    "word": "cross",
+    "song": "Down Under",
+    "artist": "Men at Work",
+    "spotify": "https://open.spotify.com/search/Down+Under+Men+at+Work",
+    "apple": "https://music.apple.com/album/down-under/282960957?i=282960968",
+    "youtube": "https://music.youtube.com/search?q=Down+Under+Men+at+Work",
+    "articleUrl": "https://en.wikipedia.org/wiki/Crux",
+    "explanation": "Crux, the Southern Cross, is the smallest constellation, yet it is famous across the Southern Hemisphere and appears on several national flags."
+  },
+  {
+    "word": "noble",
+    "song": "Gentleman",
+    "artist": "PSY",
+    "spotify": "https://open.spotify.com/search/Gentleman+PSY",
+    "apple": "https://music.apple.com/album/gentleman/1445151341?i=1445151352",
+    "youtube": "https://music.youtube.com/search?q=Gentleman+PSY",
+    "articleUrl": "https://en.wikipedia.org/wiki/Noble_gas",
+    "explanation": "The noble gases (helium, neon, argon, krypton, xenon, radon) barely react with anything. Helium is the second most abundant element in the universe."
+  },
+  {
+    "word": "ether",
+    "song": "Imaginary",
+    "artist": "Evanescence",
+    "spotify": "https://open.spotify.com/search/Imaginary+Evanescence",
+    "apple": "https://music.apple.com/album/imaginary/1440665838?i=1440666304",
+    "youtube": "https://music.youtube.com/search?q=Imaginary+Evanescence",
+    "articleUrl": "https://en.wikipedia.org/wiki/Luminiferous_aether",
+    "explanation": "The luminiferous ether was once thought to be the invisible medium that carries light. The Michelson–Morley experiment of 1887 found no sign of it."
+  },
+  {
+    "word": "blaze",
+    "song": "Burn",
+    "artist": "Ellie Goulding",
+    "spotify": "https://open.spotify.com/search/Burn+Ellie+Goulding",
+    "apple": "https://music.apple.com/album/burn/1440818331?i=1440819532",
+    "youtube": "https://music.youtube.com/search?q=Burn+Ellie+Goulding",
+    "articleUrl": "https://en.wikipedia.org/wiki/Blazar",
+    "explanation": "A blazar is an active galaxy whose jet points almost straight at Earth, making it blaze with intense, rapidly changing brightness."
+  },
+  {
+    "word": "axial",
+    "song": "Tilted",
+    "artist": "Christine and the Queens",
+    "spotify": "https://open.spotify.com/search/Tilted+Christine+and+the+Queens",
+    "apple": "https://music.apple.com/album/tilted/1332012044?i=1332012475",
+    "youtube": "https://music.youtube.com/search?q=Tilted+Christine+and+the+Queens",
+    "articleUrl": "https://en.wikipedia.org/wiki/Axial_tilt",
+    "explanation": "Earth's axial tilt of about 23.4° causes the seasons. On the equinox around 20 March, day and night are roughly equal everywhere."
+  },
+  {
+    "word": "dense",
+    "song": "Crushcrushcrush",
+    "artist": "Paramore",
+    "spotify": "https://open.spotify.com/search/Crushcrushcrush+Paramore",
+    "apple": "https://music.apple.com/album/crushcrushcrush/604863238?i=604863305",
+    "youtube": "https://music.youtube.com/search?q=Crushcrushcrush+Paramore",
+    "articleUrl": "https://en.wikipedia.org/wiki/Neutron_star",
+    "explanation": "Neutron stars are so dense that a teaspoon of their material would weigh about a billion tonnes on Earth. They are the crushed cores of massive stars."
+  },
+  {
+    "word": "discs",
+    "song": "Spinning Around",
+    "artist": "Kylie Minogue",
+    "spotify": "https://open.spotify.com/search/Spinning+Around+Kylie+Minogue",
+    "apple": "https://music.apple.com/album/spinning-around/697334317?i=697335612",
+    "youtube": "https://music.youtube.com/search?q=Spinning+Around+Kylie+Minogue",
+    "articleUrl": "https://en.wikipedia.org/wiki/Accretion_disk",
+    "explanation": "Accretion discs are flat, spinning discs of gas and dust around young stars and black holes. Planets form inside the discs around newborn stars."
+  },
+  {
+    "word": "shift",
+    "song": "Lady in Red",
+    "artist": "Chris de Burgh",
+    "spotify": "https://open.spotify.com/search/Lady+in+Red+Chris+de+Burgh",
+    "apple": "https://music.apple.com/album/lady-in-red/666064899?i=666065356",
+    "youtube": "https://music.youtube.com/search?q=Lady+in+Red+Chris+de+Burgh",
+    "articleUrl": "https://en.wikipedia.org/wiki/Redshift",
+    "explanation": "Redshift is the stretching of light to longer, redder wavelengths as objects move away. Edwin Hubble used it to show the universe is expanding."
+  },
+  {
+    "word": "bears",
+    "song": "The Bare Necessities",
+    "artist": "Phil Harris",
+    "spotify": "https://open.spotify.com/search/The+Bare+Necessities+Phil+Harris",
+    "apple": "https://music.apple.com/album/the-bare-necessities/1440779960?i=1440780188",
+    "youtube": "https://music.youtube.com/search?q=The+Bare+Necessities+Phil+Harris",
+    "articleUrl": "https://en.wikipedia.org/wiki/Ursa_Major",
+    "explanation": "Ursa Major and Ursa Minor, the Great Bear and Little Bear, contain the Big Dipper and Polaris."
+  },
+  {
+    "word": "zones",
+    "song": "Perfect",
+    "artist": "One Direction",
+    "spotify": "https://open.spotify.com/search/Perfect+One+Direction",
+    "apple": "https://music.apple.com/album/perfect/1040170924?i=1040171617",
+    "youtube": "https://music.youtube.com/search?q=Perfect+One+Direction",
+    "articleUrl": "https://en.wikipedia.org/wiki/Circumstellar_habitable_zone",
+    "explanation": "The habitable, or \"Goldilocks\", zone is the range of distances from a star where a planet could keep liquid water: not too hot and not too cold."
+  },
+  {
+    "word": "relic",
+    "song": "Echo",
+    "artist": "Incubus",
+    "spotify": "https://open.spotify.com/search/Echo+Incubus",
+    "apple": "https://music.apple.com/album/echo/271792608?i=271792872",
+    "youtube": "https://music.youtube.com/search?q=Echo+Incubus",
+    "articleUrl": "https://en.wikipedia.org/wiki/Relic_radiation",
+    "explanation": "Relic radiation is another name for the cosmic microwave background, the oldest light in the universe, released about 380,000 years after the Big Bang."
+  },
+  {
+    "word": "spins",
+    "song": "The Twist",
+    "artist": "Chubby Checker",
+    "spotify": "https://open.spotify.com/search/The+Twist+Chubby+Checker",
+    "apple": "https://music.apple.com/album/the-twist/1440562685?i=1440562877",
+    "youtube": "https://music.youtube.com/search?q=The+Twist+Chubby+Checker",
+    "articleUrl": "https://en.wikipedia.org/wiki/Rotation_period",
+    "explanation": "Every planet spins on its axis. A day on Jupiter lasts under 10 hours, while Venus spins so slowly that its day is longer than its year."
+  },
+  {
+    "word": "terra",
+    "song": "Home",
+    "artist": "Edward Sharpe & The Magnetic Zeros",
+    "spotify": "https://open.spotify.com/search/Home+Edward+Sharpe+%26+The+Magnetic+Zeros",
+    "apple": "https://music.apple.com/album/home/716436562?i=716436758",
+    "youtube": "https://music.youtube.com/search?q=Home+Edward+Sharpe+%26+The+Magnetic+Zeros",
+    "articleUrl": "https://en.wikipedia.org/wiki/Earth",
+    "explanation": "Terra is the Latin name for Earth. It lives on in words like terrestrial and terraforming, the idea of making other planets Earth-like."
+  },
+  {
+    "word": "crash",
+    "song": "Collide",
+    "artist": "Howie Day",
+    "spotify": "https://open.spotify.com/search/Collide+Howie+Day",
+    "apple": "https://music.apple.com/album/collide/306365410?i=306365421",
+    "youtube": "https://music.youtube.com/search?q=Collide+Howie+Day",
+    "articleUrl": "https://en.wikipedia.org/wiki/Andromeda%E2%80%93Milky_Way_collision",
+    "explanation": "The Milky Way and the Andromeda galaxy are heading toward each other and will crash and merge in about 4 to 5 billion years, forming one giant galaxy."
+  },
+  {
+    "word": "panel",
+    "song": "Sun Is Shining",
+    "artist": "Bob Marley & The Wailers",
+    "spotify": "https://open.spotify.com/search/Sun+Is+Shining+Bob+Marley+%26+The+Wailers",
+    "apple": "https://music.apple.com/album/sun-is-shining/957490848?i=957496238",
+    "youtube": "https://music.youtube.com/search?q=Sun+Is+Shining+Bob+Marley+%26+The+Wailers",
+    "articleUrl": "https://en.wikipedia.org/wiki/Solar_panels_on_spacecraft",
+    "explanation": "Most spacecraft run on solar panels that turn sunlight into electricity. The ISS has solar arrays that span more than a football field."
+  },
+  {
+    "word": "flame",
+    "song": "Ring of Fire",
+    "artist": "Johnny Cash",
+    "spotify": "https://open.spotify.com/search/Ring+of+Fire+Johnny+Cash",
+    "apple": "https://music.apple.com/album/ring-of-fire/251001680?i=251002253",
+    "youtube": "https://music.youtube.com/search?q=Ring+of+Fire+Johnny+Cash",
+    "articleUrl": "https://en.wikipedia.org/wiki/Flame_Nebula",
+    "explanation": "The Flame Nebula is a glowing cloud of gas and dust in Orion, near the star Alnitak. Dark dust lanes in front of it look like the outline of a burning flame."
   }
 ]

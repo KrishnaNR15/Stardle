@@ -28,8 +28,30 @@ test('dictionary loads fully (not just curated words)', () => {
   assert.ok(!core.isValidWord('zzzzz'));
 });
 
-test('dated CSV mapping selects the row for 30-11-2026', () => {
+test('dated CSV mapping selects rows across the full schedule through 31-03-2027', () => {
   assert.strictEqual(core.getWordEntryByDate('2026-11-30').word, 'space');
+  assert.strictEqual(core.getWordEntryByDate('2026-12-31').word, 'dusty');
+  assert.strictEqual(core.getWordEntryByDate('2027-01-02').word, 'cloud');
+  assert.strictEqual(core.getWordEntryByDate('2027-03-31').word, 'flame');
+
+  // Verify every single day from 24-10-2026 through 31-03-2027 has a unique word and valid metadata
+  const start = Date.UTC(2026, 9, 24);
+  const end = Date.UTC(2027, 2, 31);
+  const seen = new Set();
+  for (let ts = start; ts <= end; ts += 86400000) {
+    const iso = new Date(ts).toISOString().slice(0, 10);
+    const entry = core.getWordEntryByDate(iso);
+    assert.ok(entry, `Missing entry for ${iso}`);
+    assert.ok(!seen.has(entry.word), `Duplicate word ${entry.word} on ${iso}`);
+    seen.add(entry.word);
+    assert.ok(core.isValidWord(entry.word), `Word ${entry.word} not in dictionary`);
+    assert.ok(entry.spotify.startsWith('https://open.spotify.com/'));
+    assert.ok(entry.apple.startsWith('https://music.apple.com/'));
+    assert.ok(entry.youtube.startsWith('https://music.youtube.com/'));
+    assert.ok(entry.articleUrl.startsWith('https://'));
+    assert.ok(entry.explanation && entry.explanation.length > 20);
+  }
+  assert.strictEqual(seen.size, 159);
 });
 
 test('puzzle-info issues a token and never reveals the word', async () => {
@@ -61,7 +83,7 @@ test('guesses without a valid token are rejected (no unlimited probing)', async 
 test('six guesses end the game and reveal the solution; a 7th is refused', async () => {
   const ip = '5.5.5.5';
   let token = (await call(puzzleInfo, { method: 'GET', ip })).body.token;
-  const words = ['crane', 'slate', 'audit', 'bench', 'pilot', 'motor'].filter((w) => w !== today);
+  const words = ['crane', 'slate', 'audit', 'bench', 'pilot', 'motor', 'grain'].filter((w) => w !== today).slice(0, 6);
   let last;
   for (const w of words) {
     last = await call(checkGuess, { body: { guess: w, token }, ip });
