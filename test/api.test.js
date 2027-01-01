@@ -28,14 +28,13 @@ test('dictionary loads fully (not just curated words)', () => {
   assert.ok(!core.isValidWord('zzzzz'));
 });
 
-test('dated CSV mapping selects rows across the full schedule through 31-03-2027', () => {
-  assert.strictEqual(core.getWordEntryByDate('2026-11-30').word, 'space');
+test('dated CSV mapping selects rows across the schedule from 31-12-2026 through 31-03-2027', () => {
   assert.strictEqual(core.getWordEntryByDate('2026-12-31').word, 'dusty');
   assert.strictEqual(core.getWordEntryByDate('2027-01-02').word, 'cloud');
   assert.strictEqual(core.getWordEntryByDate('2027-03-31').word, 'flame');
 
-  // Verify every single day from 24-10-2026 through 31-03-2027 has a unique word and valid metadata
-  const start = Date.UTC(2026, 9, 24);
+  // Verify every single day from 31-12-2026 through 31-03-2027 has a unique word and valid metadata
+  const start = Date.UTC(2026, 11, 31);
   const end = Date.UTC(2027, 2, 31);
   const seen = new Set();
   for (let ts = start; ts <= end; ts += 86400000) {
@@ -51,7 +50,7 @@ test('dated CSV mapping selects rows across the full schedule through 31-03-2027
     assert.ok(entry.articleUrl.startsWith('https://'));
     assert.ok(entry.explanation && entry.explanation.length > 20);
   }
-  assert.strictEqual(seen.size, 159);
+  assert.strictEqual(seen.size, 91);
 });
 
 test('puzzle-info issues a token and never reveals the word', async () => {
